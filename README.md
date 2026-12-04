@@ -1,22 +1,29 @@
 # Hi there, I'm Sohaib Shaheen 👋
 
-## Network Engineer | CCNP Enterprise | CCNA
+### Junior Network Engineer | CCNA | CCNP | Networking | DIT
+📍 Peshawar, Pakistan | 🕒 UTC +05:00
 
-I don't just configure networks; I build and troubleshoot Enterprise Networks.
+---
 
-### 🚀 What I Do
-- **Enterprise Routing:** OSPF, EIGRP, BGP, MPLS
-- **Switching:** VLANs, STP, EtherChannel, VTP
-- **Security:** ACLs, NAT, VPN, AAA, 802.1X, Zone-Based Firewall
-- **Automation:** Python, Netmiko - Automating Network Tasks
-- **Tools:** GNS3, EVE-NG, Cisco Packet Tracer, Wireshark, VMware
+### 🚀 About Me
+- 🎓 DIT | CCNA | CCNP - Focused on Networking & IT Infrastructure
+- 💻 Self Employed - Working on Real-World Network Projects
+- 🌐 Passionate about Routing, Switching, Network Security & Troubleshooting
+- 📈 Currently Learning & Building Projects to Grow as a Network Engineer
 
-### 📂 My Labs
-- Check my `CCNA-Networking-Labs` repo - Actually, it's CCNP Level Labs now!
-- Real Enterprise Topologies, Not Just Basic Labs
+### 🛠️ Skills
+- **Networking:** Routing, Switching, VLAN, STP, OSPF, EIGRP, BGP, ACL, NAT
+- **Tools:** Cisco Packet Tracer, GNS3, Wireshark, VMware
+- **Systems:** Windows, Linux Basics
+- **Other:** Network Troubleshooting, LAN / WAN Setup
 
-### 📫 Connect With Me
-- 📍 Peshawar, Pakistan
-- 💼 Open to Network Engineer / NOC Engineer Roles
+### 📂 My Projects
+- Check my repositories below for Networking Labs & Configurations!
 
-> "Network Down? I Fix It."
+### 📫 Let's Connect
+- **LinkedIn:** linkedin.com/in/sohaib-shaheen
+- **GitHub:** github.com/Sohaib-Shaheen
+- **Location:** Peshawar, Pakistan
+
+---
+⭐ Feel free to explore my repositories and connect with me!
