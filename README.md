@@ -7,7 +7,7 @@
 
 ### 🚀 About Me
 - 🎓 DIT | CCNA | CCNP - Focused on Networking & IT Infrastructure
-- 💻 Self Employed - Working on Real-World Network Projects
+- 💻 Self-Employed - Working on Real-World Network Projects
 - 🌐 Passionate about Routing, Switching, Network Security & Troubleshooting
 - 📈 Currently Learning & Building Projects to Grow as a Network Engineer
 
