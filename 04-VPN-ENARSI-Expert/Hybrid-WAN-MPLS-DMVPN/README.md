@@ -6,7 +6,7 @@
 [CCNP](https://img.shields.io/badge/CCNP-Enterprise-blue?style=for-the-badge&logo=cisco)
 [MPLS](https://img.shields.io/badge/MPLS-Primary_WAN-orange?style=for-the-badge)
 [DMVPN](https://img.shields.io/badge/DMVPN-Backup_WAN-green?style=for-the-badge)
-[EVE-NG](https://img.shields.io/badge/Lab-EVE--NG-red?style=for-the-badge)
+[GNS3](https://img.shields.io/badge/Lab-GNS3-orange?style=for-the-badge)
 [Cisco](https://img.shields.io/badge/Cisco-IOS-1BA0D7?style=for-the-badge&logo=cisco)
 
 **If MPLS goes down, business should NOT stop.**
@@ -81,7 +81,7 @@
 ---
 
 ## 🛠️ Lab Environment
-**EVE-NG | Cisco IOS | Wireshark**
+**GNS3 | Cisco IOS | Wireshark**
 
 ---
 
