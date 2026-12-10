@@ -3,7 +3,7 @@
 > **4 Routers, 4 Switches, 4 ISPs - Zero Single Point of Failure.**
 > Built in **EVE-NG** | HSRP Load Balancing + LACP + DHCP | CCNP Enterprise Level
 
-![Topology](topology.png)
+![Topology](HSRP%20Topology.png)
 
 ---
 
