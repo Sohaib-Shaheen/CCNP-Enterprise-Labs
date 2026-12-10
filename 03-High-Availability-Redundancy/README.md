@@ -117,8 +117,10 @@ show standby brief
 
 ## 👨‍💻 Author
 
-**Sohaib Shaheen** - Network Engineer | CCNP Enterprise<br>
-GitHub: github.com/SohaibShaheen-NetworkEngineer<br>
-Lab: EVE-NG<br>
+**Sohaib Shaheen** - Network Engineer | CCNP Enterprise
+
+GitHub: github.com/SohaibShaheen-NetworkEngineer
+
+Lab: EVE-NG
 
 > ⭐ Agar ye Lab pasand aaye to Repo ko Star zaroor dena!
