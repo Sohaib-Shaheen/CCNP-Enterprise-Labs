@@ -3,7 +3,7 @@
 > **A Complete Enterprise Lab:** WAN + LAN + Security + Redundancy - All in One Topology.
 > Built in **EVE-NG** | Tested & Verified | CCNP Enterprise Level
 
-![Topology](topology.png)
+![Topology](IPSec%20over%20GRE.png)
 
 ---
 
