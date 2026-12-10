@@ -1,4 +1,4 @@
-# 🚀 GRE over IPsec | Full Enterprise Network Lab
+# 🚀 IPsec over GRE | Full Enterprise Network Lab
 
 > **A Complete Enterprise Lab:** WAN + LAN + Security + Redundancy - All in One Topology.
 > Built in **EVE-NG** | Tested & Verified | CCNP Enterprise Level
@@ -41,7 +41,7 @@ Branch ke andar **HSRP, EtherChannel, DHCP, IPSLA Tracking** se **Full Redundanc
 ### 3. Redundancy - Agar Kuch Down Ho Jaye To?
 - **HSRP:** VLAN 40 ka Active Gateway **MLS7**, VLAN 50 ka Active **MLS6**. Ek down to dusra 1 sec me le lega.
 - **EtherChannel:** LACP + PagP - 2 Links ko mila ke 1 Logical Link banaya, Bandwidth Double + Failover.
-- **IPSLA + TRACK:** MLS6/MLS7 Internet ko Ping karte rehte hain. Agar Track fail ho to HSRP Priority khud kam ho jati hai aur dusra Switch Active ban jata hai.
+- **IPSLA + TRACK:** MLS6/MLS7 Internet ko ping karte rehte hain. Agar Track fail ho to HSRP Priority khud kam ho jati hai aur dusra Switch Active ban jata hai.
 - **STP:** VLAN 40 ka Root **MLS7**, VLAN 50 ka Root **MLS6** - Load Balancing ke liye.
 
 ### 4. Services
@@ -62,7 +62,7 @@ Branch ke andar **HSRP, EtherChannel, DHCP, IPSLA Tracking** se **Full Redundanc
 
 ## ⚙️ How To Run This Lab
 
-1.  `GRE-over-IPSec.unl` file download karo
+1.  `IPSec over GRE.unl` file download karo
 2.  EVE-NG me **Import** karo
 3.  `configs/` folder se har device ki config **Load** karo
 4.  Sab devices ko **Start** karo aur 2 min wait karo
